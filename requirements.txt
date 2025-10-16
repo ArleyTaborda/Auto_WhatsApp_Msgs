@@ -1,0 +1,5 @@
+1. Python 3.x (version >= 3.6 recomendada)
+2. Selenium
+3. python-docx
+4. Geckodriver (para Firefox WebDriver)
+5. Firefox Browser
